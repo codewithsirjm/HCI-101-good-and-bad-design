@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAD DESIGN EXAMPLE - HCI Learning</title>
+    <style>
+        /* BAD PRACTICE: Overly bright, clashing colors that hurt the eyes */
+        body {
+            background-color: #00FF00; /* Neon green background - BAD! */
+            color: #FF0000; /* Red text on green - BAD! */
+            font-family: "Comic Sans MS", cursive; /* Comic Sans - BAD! */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* BAD PRACTICE: No clear layout structure, everything left-aligned */
+        .container {
+            width: 100%;
+            padding: 10px;
+        }
+
+        /* BAD PRACTICE: Inconsistent and poor typography */
+        h1 {
+            font-size: 48px; /* Too large - BAD! */
+            color: #FF00FF; /* Magenta - clashes with background */
+            text-align: left;
+            margin: 5px;
+        }
+
+        h2 {
+            font-size: 8px; /* Too small - BAD! */
+            color: #FFFF00; /* Yellow - hard to read */
+            margin: 2px;
+        }
+
+        /* BAD PRACTICE: Poor navigation placement and styling */
+        .nav {
+            background-color: #0000FF; /* Blue - more clashing colors */
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+
+        .nav a {
+            color: #FF00FF; /* Magenta links - BAD! */
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 14px;
+        }
+
+        /* BAD PRACTICE: Unclear button styling */
+        .button {
+            background-color: #FF0000; /* Red button */
+            color: #00FF00; /* Green text on red - BAD! */
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        /* BAD PRACTICE: Poor image handling */
+        .image {
+            width: 100%;
+            height: 200px;
+            object-fit: stretch; /* Stretches images - BAD! */
+            border: 3px solid #FF00FF;
+        }
+
+        /* BAD PRACTICE: No spacing or proper layout */
+        .content {
+            margin: 0;
+            padding: 0;
+            line-height: 1.2; /* Too tight spacing - BAD! */
+        }
+
+        /* BAD PRACTICE: No mobile responsiveness */
+        @media (max-width: 768px) {
+            /* No mobile styles - BAD! */
+        }
+    </style>
+</head>
+<body>
+    <!-- BAD PRACTICE: Poor semantic structure -->
+    <div class="container">
+        <!-- BAD PRACTICE: Navigation buried in content -->
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Services</a>
+        </div>
+
+        <!-- BAD PRACTICE: Inconsistent heading hierarchy -->
+        <h1>WELCOME TO OUR WEBSITE!!!</h1>
+        <h2>This is a subtitle</h2>
+
+        <!-- BAD PRACTICE: Poor content organization -->
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            
+            <!-- BAD PRACTICE: Unclear button labels -->
+            <button class="button">Click Here!!!</button>
+            <button class="button">Do Something!!!</button>
+            <button class="button">Go Somewhere!!!</button>
+
+            <!-- BAD PRACTICE: Poor image implementation -->
+            <img src="https://via.placeholder.com/400x200/FF0000/FFFFFF?text=Stretched+Image" alt="A stretched image" class="image">
+            
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            
+            <!-- BAD PRACTICE: Inconsistent text sizes -->
+            <p style="font-size: 24px;">This text is too large!</p>
+            <p style="font-size: 8px;">This text is too small!</p>
+            <p style="font-size: 16px;">This text is normal size.</p>
+        </div>
+
+        <!-- BAD PRACTICE: Footer with poor contrast -->
+        <div style="background-color: #FFFF00; color: #00FFFF; padding: 20px; margin-top: 50px;">
+            <p>© 2024 Bad Design Example - This footer has terrible contrast!</p>
+        </div>
+    </div>
+</body>
+</html> 
